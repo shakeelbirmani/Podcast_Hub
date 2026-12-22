@@ -1,0 +1,13 @@
+-keepclassmembers,allowobfuscation class com.example.podcasthub.data.Podcast {
+    <init>(...);
+    <fields>;
+}
+-keepclassmembers,allowobfuscation class com.example.podcasthub.data.Episode {
+    <init>(...);
+    <fields>;
+}
+
+-keepattributes Signature,InnerClasses,EnclosingMethod
+
+-keep class com.example.podcasthub.data.EpisodeCheckReceiver { *; }
+-keep class com.example.podcasthub.data.BootReceiver { *; }
